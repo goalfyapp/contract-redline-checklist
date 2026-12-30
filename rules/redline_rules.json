@@ -1,0 +1,85 @@
+{
+  "ruleset_version": "1.0.0",
+  "disclaimer": "Sample/verification workflow only for pre-counsel review; does not constitute legal advice.",
+  "rules": [
+    {
+      "rule_id": "renewal_notice_change",
+      "category": "Renewal Term & Auto-Renewal Notice",
+      "risk_level": "high",
+      "title_keywords": ["renewal", "auto-renew", "auto renewal", "term and renewal", "term"],
+      "body_keywords": [
+        "automatically renew",
+        "auto-renew",
+        "renewal term",
+        "successive",
+        "prior written notice",
+        "non-renewal",
+        "opt out"
+      ],
+      "reviewer_prompt": "Confirm whether the revised renewal duration and opt-out notice deadline fit internal budget approval calendars."
+    },
+    {
+      "rule_id": "payment_terms_change",
+      "category": "Payment Terms & Invoicing Trigger",
+      "risk_level": "high",
+      "title_keywords": ["payment", "invoicing", "fees", "billing"],
+      "body_keywords": [
+        "net ",
+        "invoice",
+        "written acceptance",
+        "late fee",
+        "interest",
+        "payable within",
+        "payment terms"
+      ],
+      "reviewer_prompt": "Verify cash-flow impact of shortened Net terms, invoice-vs-acceptance trigger shifts, and revised late-payment interest rates."
+    },
+    {
+      "rule_id": "liability_cap_change",
+      "category": "Limitation of Liability Cap",
+      "risk_level": "high",
+      "title_keywords": ["limitation of liability", "liability", "liability cap"],
+      "body_keywords": [
+        "aggregate liability",
+        "total liability",
+        "shall not exceed",
+        "fees paid",
+        "consequential",
+        "liability cap"
+      ],
+      "reviewer_prompt": "Escalate any reduction in liability ceiling, shift from mutual to unilateral cap, or narrowed carve-outs to legal counsel."
+    },
+    {
+      "rule_id": "breach_termination_change",
+      "category": "Breach Cure & Unilateral Termination",
+      "risk_level": "high",
+      "title_keywords": ["termination", "breach", "suspension", "cure"],
+      "body_keywords": [
+        "material breach",
+        "cure",
+        "terminate for convenience",
+        "unilaterally",
+        "sole discretion",
+        "remaining fees",
+        "immediately due"
+      ],
+      "reviewer_prompt": "Check whether the cure window is operationally achievable and whether unilateral termination or fee acceleration was introduced."
+    },
+    {
+      "rule_id": "governing_law_dispute_change",
+      "category": "Governing Law & Dispute Resolution",
+      "risk_level": "high",
+      "title_keywords": ["governing law", "dispute", "jurisdiction", "arbitration", "venue"],
+      "body_keywords": [
+        "governed by",
+        "laws of",
+        "exclusive jurisdiction",
+        "binding arbitration",
+        "arbitration",
+        "prevailing party",
+        "venue"
+      ],
+      "reviewer_prompt": "Confirm with counsel whether the changed governing jurisdiction, mandatory arbitration forum, or prevailing-party fee shifting is acceptable."
+    }
+  ]
+}
