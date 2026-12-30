@@ -1,0 +1,38 @@
+MASTER SERVICES AGREEMENT (SYNTHETIC SAMPLE — VERSION 2 COUNTERPARTY RETURN)
+Parties: Northwind Logistics LLC ("Customer") and CinderCloud Systems Inc. ("Vendor")
+Effective Date: January 15, 2027
+
+--- Page 1 ---
+Section 1. Definitions
+1.1 Affiliates. "Affiliate" means any entity that directly or indirectly controls, is controlled by, or is under common control with a party.
+1.2 Services. "Services" means the hosted workflow orchestration platform and implementation deliverables described in an executed Order Form.
+
+Section 2. Scope of Services
+2.1 Standard of Care. Vendor shall perform the Services in a professional and workmanlike manner consistent with generally accepted industry standards.
+2.2 Service Availability. Vendor shall maintain a monthly uptime percentage of at least 99.9% excluding scheduled maintenance windows announced 72 hours in advance.
+
+--- Page 2 ---
+Section 3. Term and Renewal
+3.1 Initial Term. This Agreement begins on the Effective Date and continues for an initial term of 12 months unless earlier terminated under Section 8.
+3.2 Auto-Renewal Notice. Following the Initial Term, this Agreement shall automatically renew for successive 24-month renewal terms unless either party delivers at least 90 days prior written notice of non-renewal before the end of the then-current term.
+
+Section 4. Fees and Payment Terms
+4.1 Invoicing and Payment. Customer shall pay invoices within Net 15 days following the invoice date regardless of acceptance testing status. Overdue amounts may accrue late interest at 2.0% per month.
+4.2 Taxes. Fees are exclusive of applicable sales, use, or value-added taxes, which shall be itemized separately on each invoice.
+
+--- Page 3 ---
+Section 5. Confidentiality
+5.1 Mutual Obligations. Each party shall hold the other party's Confidential Information in strict confidence using at least the same degree of care it uses for its own confidential information, and no less than reasonable care, for a period of 3 years following expiration or termination.
+
+Section 6. Intellectual Property
+6.1 Customer Data. Customer retains all right, title, and interest in and to Customer Data. Vendor receives only a limited license to process Customer Data solely to deliver the Services.
+
+Section 7. Limitation of Liability
+7.1 Liability Cap. Vendor's total aggregate liability arising out of or relating to this Agreement shall not exceed the total fees paid by Customer during the preceding 3 months, up to a maximum cap of $25,000. Vendor shall not be liable for indirect, incidental, or consequential damages.
+
+Section 8. Termination and Breach Cure
+8.1 Termination for Cause and Suspension. Vendor may terminate this Agreement for material breach if Customer fails to cure such breach within 10 days after receiving written notice. Customer may not terminate for convenience prior to expiration. Vendor may unilaterally suspend or terminate Services in its sole discretion upon 10 days notice, and all remaining unpaid fees for the Term shall become immediately due and payable.
+
+--- Page 4 ---
+Section 9. Governing Law and Dispute Resolution
+9.1 Governing Law and Dispute Resolution. This Agreement shall be governed by and construed in accordance with the laws of the State of Texas, without regard to conflict-of-laws principles. Any dispute arising out of this Agreement shall be resolved by final and binding arbitration administered by AAA in Austin, Texas. The prevailing party shall be entitled to recover its reasonable attorneys' fees and costs.
